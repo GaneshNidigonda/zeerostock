@@ -1,0 +1,107 @@
+[
+    {
+        "id": 1,
+        "productName": "Executive Office Chair",
+        "category": "Furniture",
+        "price": 299.99,
+        "supplier": "Premium Office Solutions"
+    },
+    {
+        "id": 2,
+        "productName": "Wireless Bluetooth Headphones",
+        "category": "Electronics",
+        "price": 149.99,
+        "supplier": "TechWorld Distributors"
+    },
+    {
+        "id": 3,
+        "productName": "Ergonomic Standing Desk",
+        "category": "Furniture",
+        "price": 599.99,
+        "supplier": "Modern Workspace Co."
+    },
+    {
+        "id": 4,
+        "productName": "LED Monitor 27-inch",
+        "category": "Electronics",
+        "price": 349.99,
+        "supplier": "TechWorld Distributors"
+    },
+    {
+        "id": 5,
+        "productName": "Premium Notebook Set",
+        "category": "Stationery",
+        "price": 24.99,
+        "supplier": "Office Essentials Ltd."
+    },
+    {
+        "id": 6,
+        "productName": "Mechanical Keyboard",
+        "category": "Electronics",
+        "price": 129.99,
+        "supplier": "TechWorld Distributors"
+    },
+    {
+        "id": 7,
+        "productName": "Filing Cabinet 4-Drawer",
+        "category": "Furniture",
+        "price": 189.99,
+        "supplier": "Premium Office Solutions"
+    },
+    {
+        "id": 8,
+        "productName": "Gel Pen Pack (12pcs)",
+        "category": "Stationery",
+        "price": 12.99,
+        "supplier": "Office Essentials Ltd."
+    },
+    {
+        "id": 9,
+        "productName": "Conference Room Table",
+        "category": "Furniture",
+        "price": 899.99,
+        "supplier": "Modern Workspace Co."
+    },
+    {
+        "id": 10,
+        "productName": "Wireless Mouse",
+        "category": "Electronics",
+        "price": 49.99,
+        "supplier": "TechWorld Distributors"
+    },
+    {
+        "id": 11,
+        "productName": "Printer Paper A4 (500 sheets)",
+        "category": "Stationery",
+        "price": 8.99,
+        "supplier": "Office Essentials Ltd."
+    },
+    {
+        "id": 12,
+        "productName": "Adjustable Monitor Arm",
+        "category": "Furniture",
+        "price": 79.99,
+        "supplier": "Modern Workspace Co."
+    },
+    {
+        "id": 13,
+        "productName": "USB-C Hub 7-in-1",
+        "category": "Electronics",
+        "price": 69.99,
+        "supplier": "TechWorld Distributors"
+    },
+    {
+        "id": 14,
+        "productName": "Whiteboard 4x3 ft",
+        "category": "Stationery",
+        "price": 149.99,
+        "supplier": "Office Essentials Ltd."
+    },
+    {
+        "id": 15,
+        "productName": "Executive Leather Chair",
+        "category": "Furniture",
+        "price": 799.99,
+        "supplier": "Premium Office Solutions"
+    }
+]
