@@ -14,7 +14,6 @@ A comprehensive inventory management system built with React, Express, and SQLit
 - [Search Logic](#search-logic)
 - [Database Schema](#database-schema)
 - [Performance Optimizations](#performance-optimizations)
-- [Screenshots](#screenshots)
 - [Deployment](#deployment)
 - [Contributing](#contributing)
 
@@ -367,16 +366,6 @@ ORDER BY total_inventory_value DESC;
    - Use EXPLAIN QUERY PLAN to analyze queries
    - Consider materialized views for complex aggregations
 
-## 📸 Screenshots
-
-### Inventory Search Interface
-![Search Interface](https://via.placeholder.com/800x500/f3f4f6/1e40af?text=Inventory+Search+UI)
-
-### Database Management Dashboard
-![Database Dashboard](https://via.placeholder.com/800x500/f3f4f6/1e40af?text=Database+Management+Dashboard)
-
-### Responsive Mobile View
-![Mobile View](https://via.placeholder.com/400x800/f3f4f6/1e40af?text=Mobile+Responsive+View)
 
 ## 🚀 Deployment
 
@@ -413,17 +402,7 @@ CORS_ORIGIN=https://your-frontend.vercel.app
 REACT_APP_API_URL=https://your-backend.onrender.com/api
 ```
 
-## 📝 Submission Details
 
-### GitHub Repository
-👉 https://github.com/your-username/zeerostock-assignment
-
-### Deployed Application
-👉 Frontend: https://zeerostock.vercel.app
-👉 Backend: https://zeerostock-api.onrender.com
-
-### Screen Recording
-👉 https://drive.google.com/file/d/your-recording-link/view
 
 ## 🤝 Contributing
 
